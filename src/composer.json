@@ -1,0 +1,22 @@
+{
+    "name": "matomas/netflixsemi",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Examen\\DWES\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Miguel A. Tomás"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "phroute/phroute": "^2.2",
+        "ramsey/uuid": "^4.9.4",
+        "respect/validation": "^2.5",
+      "ext-pdo": "*"
+    }
+}
